@@ -3,3 +3,6 @@ this is a testing repository .
 
 
 now i am making a second commit and modyfing to see if we can use a seperate tab for entering a commit message . 
+
+
+this is just a small modification which is done after dual booting 
